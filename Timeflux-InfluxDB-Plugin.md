@@ -40,4 +40,5 @@ In order to run the plugin in the repository, a Dockerfile is provided for easy 
 If an error occurred, it probably means that the Timeflux app was unable to locate the InfluxDB instance. Possible solutions is to make sure that a database with the name “test” exists on the instance. Change “test” to whatever you changed the “database” parameter to in step 3. To create a database in InfluxDB, open an InfluxDB-shell and execute `CREATE DATABASE test;`.
 
 `Dockerfile`
+
 ![An example Dockerfile](https://github.com/mmlabox/TeamSystems/blob/main/images/timeflux3.png)
