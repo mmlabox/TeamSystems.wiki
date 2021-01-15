@@ -1,5 +1,4 @@
-Raspberry Pi & Timeflux
-1. Setting up the Pi
+# 1. Setting up the Pi
 This is written for using the Model 4 B of the Pi, all the accessories and equipment needed for actually running the Pi can be found here. One thing to note from previous Model 3 is that you do need a micro-HDMI for the display for Model 4.
 
 First step, use any flash-tool available to flash an SD-card with the Raspberry Pi OS. Raspberry has their own tool-kit for this, called Raspberry Pi Imager and can be found here. I did end up having an issue using this software to flash the Raspberry Pi OS (recommended)-version onto my own card and did use BalenEtcher instead, if you choose this method you need to download the image for the OS here.
@@ -23,7 +22,7 @@ Download your VNC software of choice or use this. Simply use the IP address you 
 
 Note - it could be a good idea to set a static IP for your Pi if you want to access it more than once using this method.
 
-2. Installning Timeflux
+# 2. Installning Timeflux
 If you want to install Timeflux on your Pi simply follow the instructions here. Everything should be good to go, except using Conda on your Pi, as of writing it is not supported for Python 3.7 and Pi which is required for Timeflux to run. So just skip installing conda and run the pip-installations and it should work.
 
 However if you want to use a virtual environment check this out.
