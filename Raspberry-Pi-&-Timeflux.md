@@ -45,7 +45,7 @@ docker run jeasoup/rpi-timeflux
 
 this should pull the image and run a container. At the moment it is configured to stay alive till you stop the container, for dev/testing purposes. To get into the container shell, run 
 
-docker exec -it <container id> bash. 
+`docker exec -it <container id> bash`. 
 
 Once in the shell you can use 
 
