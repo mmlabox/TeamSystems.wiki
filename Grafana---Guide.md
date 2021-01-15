@@ -1,27 +1,28 @@
-Grafana 
+Grafana
+
 Guide
 
 This is a short guide on how to setup and use grafana for viewing data from an influxDB. Grafana provides good instructions on how to install the software here. Just follow the instructions depending on what OS you are running.
 
 
-1. Setting up a data source
+# 1. Setting up a data source
 Once you follow the instructions on installing and starting your Grafana service you should be able to access grafana at your localhost:3000. Login in default user and password, which should be admin - admin.
 
 Once logged in you will need to add a datasource to work with. Hit the cogwheel to your left in the menu and click on Data Sources:  
 
-Once here we’ll Add data source, select influx DB from the list of time series databases. Name the source whatever you feel like but important fields that we need to fill in correct are:
+Once here we’ll **Add data source**, select **influx DB** from the list of time series databases. Name the source whatever you feel like but important fields that we need to fill in correct are:
 
-⦁	Url: This should be the current Ip-address of your VM on GCP, don't forget to add the port as well, which is 8086 (default for influxdb), example of format to fill in: http://<ip>:<port>
-⦁	Database: Use current database for the project
-⦁	User: Use current admin user for the influxDB
-⦁	Password: Use current password for the influxDB
-⦁	HTTP Method: GET
+* **Url**: This should be the current Ip-address of your VM on GCP, don't forget to add the port as well, which is 8086 (default for influxdb), example of format to fill in: **http://<ip>:<port>**
+* **Database**: Use current database for the project
+* **User**: Use current admin user for the influxDB
+* **Password**: Use current password for the influxDB
+* **HTTP Method**: GET
 
 Now save and test the connection, if everything was filled in properly we should now have a connection to the database.
 
 
 
-2. Setting up a Dashboard
+# 2. Setting up a Dashboard
 
 Once we have data source we can create a dashboard to view our data:
  
@@ -30,17 +31,17 @@ Once created, add a panel and name it whatever you want (you can create multiple
 
 When adding a new panel there’s a lot of options to get overwhelmed with, but focus on these settings to display your data for now, although feel free to play around with different options:
 
-⦁	Select a our earlier added source here:
+* Select a our earlier added source here:
  
-⦁	Now edit the GUI for the query to be used on the data source:
+* Now edit the GUI for the query to be used on the data source:
  
-⦁	Enter a measurement that you wish to use
-⦁	Enter what value to select
-⦁	Remove mean() and add first()
+* Enter a measurement that you wish to use
+* Enter what value to select
+* Remove mean() and add first()
 
 That should give you something to start with! If no data is visible it is probably because of the time interval used. Just save the panel and go back to your dashboard and we can change the time interval and refresh time for the panel from there.
 
-3. Filtering time intervals and refreshing panels
+# 3. Filtering time intervals and refreshing panels
 
 In the dashboard view you can access these settings to change what interval of time to view and how often to update our panels:
  
