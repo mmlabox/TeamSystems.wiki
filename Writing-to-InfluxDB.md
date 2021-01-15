@@ -32,14 +32,16 @@ This is an example of actually writing data. Notice that you need to provide a m
 The first parameter is the actual data, the DataFrame, that you will send.
 
 ## 2.1 Example of how the DataFrame should look like
-Here follows an example on how the DataFrame should be constructed. NOTE Make sure you provide a timestamp and seen below named time:
+Here follows an example on how the DataFrame should be constructed. **NOTE** Make sure you provide a timestamp and seen below named ***time***:
+
+![DataFrame structure](https://github.com/mmlabox/TeamSystems/blob/main/images/influx1.png)
 
 # 3. Setting up your time file for config data
 As mentioned before we do have some “sensitive” data that we do not wish to have accessible in our gitHub-repos when we implement the functionality to write to our database. So we need to use an .env file to store our configs locally and not push this to our repos. We will be using **python-dotenv** which you can find and read more about here.
 
-**NOTE!** please add .env file to gitignore to make sure the information is not pushed to your repo
+**NOTE!** please add `.env`-file to `.gitignore` to make sure the information is not pushed to your repo
 
-Basically follow the instructions and install the module and put the following data in your .env file like this example:
+An image of what the `.env` file should look like exists, but is not uploaded here because of privacy reasons. Please contact a project supervisor if you need it.
 
 Access the .env data by using:
 ```python
