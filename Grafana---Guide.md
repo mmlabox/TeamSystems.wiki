@@ -8,7 +8,8 @@ This is a short guide on how to setup and use grafana for viewing data from an i
 # 1. Setting up a data source
 Once you follow the instructions on installing and starting your Grafana service you should be able to access grafana at your localhost:3000. Login in default user and password, which should be admin - admin.
 
-Once logged in you will need to add a datasource to work with. Hit the cogwheel to your left in the menu and click on Data Sources:  
+Once logged in you will need to add a datasource to work with. Hit the cogwheel to your left in the menu and click on Data Sources: 
+![Data Sources](https://github.com/mmlabox/TeamSystems/blob/main/images/grafana1.png) 
 
 Once here we’ll **Add data source**, select **influx DB** from the list of time series databases. Name the source whatever you feel like but important fields that we need to fill in correct are:
 
