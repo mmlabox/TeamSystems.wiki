@@ -6,19 +6,20 @@ First step, use any flash-tool available to flash an SD-card with the Raspberry 
 Once the card is flashed follow the instructions on how to plug-in your Pi, these can be found here. If you stick to the guide you should be all set to boot up your Pi.
 
 If you however want to access your Pi using SSH and VNC see next section “1.1 SSH & VNC”.
-1.1 SSH & VNC
+
+## 1.1 SSH & VNC
 There are many guides out there on how to do this and it’s fairly simple. Feel free to google around or try these steps below:
 
 If you have access to a monitor, watch this video.
 
 If you do not, follow these steps:
 
-If it is the first time booting up your Pi using you’ll need to create a file called SSH in the root of your SD-card, this will enable SSH. Power up and connect your Pi to your network using ethernet.
-Access your router and check the list for connected devices and find your Pi and the IP address for it.
-Alternatively, open command-line and type ifconfig and hit enter, if you used ethernet ip will be listed under eth0, if you used wifi it’s listed under wlan0
-From your host computer of choice use `ssh pi@<ip-adress-here>` from the terminal. This should prompt you with username and password, by default the name is pi and password is raspberry.
-Once inside the shell use sudo raspi-config then navigate to Interfacing `Options > VNC` and enable it.
-Download your VNC software of choice or use this. Simply use the IP address you acquired and whatever username and password you have for your Pi and now you should be able to access the Pi desktop following the instructions from chosen VNC software.
+1. If it is the first time booting up your Pi using you’ll need to create a file called SSH in the root of your SD-card, this will enable SSH. Power up and connect your Pi to your network using ethernet.
+2. Access your router and check the list for connected devices and find your Pi and the IP address for it.
+    - Alternatively, open command-line and type ifconfig and hit enter, if you used ethernet ip will be listed under eth0, if you used wifi it’s listed under wlan0
+3. From your host computer of choice use `ssh pi@<ip-adress-here>` from the terminal. This should prompt you with username and password, by default the name is pi and password is raspberry.
+4. Once inside the shell use sudo raspi-config then navigate to Interfacing `Options > VNC` and enable it.
+5. Download your VNC software of choice or use this. Simply use the IP address you acquired and whatever username and password you have for your Pi and now you should be able to access the Pi desktop following the instructions from chosen VNC software.
 
 Note - it could be a good idea to set a static IP for your Pi if you want to access it more than once using this method.
 
@@ -27,7 +28,7 @@ If you want to install Timeflux on your Pi simply follow the instructions here. 
 
 However if you want to use a virtual environment check this out.
 
-2.1 Timeflux & Docker
+## 2.1 Timeflux & Docker
 If you want to use docker on the Pi there’s as said before many guides out there, so feel free to google or use these steps: 
 
 ```
