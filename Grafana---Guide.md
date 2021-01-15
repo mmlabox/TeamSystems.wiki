@@ -2,7 +2,7 @@ Grafana
 
 Guide
 
-This is a short guide on how to setup and use grafana for viewing data from an influxDB. Grafana provides good instructions on how to install the software here. Just follow the instructions depending on what OS you are running.
+This is a short guide on how to setup and use grafana for viewing data from an influxDB. Grafana provides good instructions on how to install the software [here](https://grafana.com/docs/grafana/latest/installation/). Just follow the instructions depending on what OS you are running.
 
 
 # 1. Setting up a data source
