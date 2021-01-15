@@ -17,8 +17,8 @@ If you do not, follow these steps:
 If it is the first time booting up your Pi using you’ll need to create a file called SSH in the root of your SD-card, this will enable SSH. Power up and connect your Pi to your network using ethernet.
 Access your router and check the list for connected devices and find your Pi and the IP address for it.
 Alternatively, open command-line and type ifconfig and hit enter, if you used ethernet ip will be listed under eth0, if you used wifi it’s listed under wlan0
-From your host computer of choice use ssh pi@<ip-adress-here> from the terminal. This should prompt you with username and password, by default the name is pi and password is raspberry.
-Once inside the shell use sudo raspi-config then navigate to Interfacing Options > VNC and enable it.
+From your host computer of choice use `ssh pi@<ip-adress-here>` from the terminal. This should prompt you with username and password, by default the name is pi and password is raspberry.
+Once inside the shell use sudo raspi-config then navigate to Interfacing `Options > VNC` and enable it.
 Download your VNC software of choice or use this. Simply use the IP address you acquired and whatever username and password you have for your Pi and now you should be able to access the Pi desktop following the instructions from chosen VNC software.
 
 Note - it could be a good idea to set a static IP for your Pi if you want to access it more than once using this method.
@@ -31,9 +31,11 @@ However if you want to use a virtual environment check this out.
 2.1 Timeflux & Docker
 If you want to use docker on the Pi there’s as said before many guides out there, so feel free to google or use these steps: 
 
+```
 curl -sSl https://get.docker.com | sh
 sudo usermod -aG docker pi
 docker run hello-world
+```
 
 If steps 3 succeeded docker is now installed and you should be good to go, have a look at the docker documentation, because it can be quite a lot to take in at first.
 
@@ -41,7 +43,7 @@ Now if you want to run timeflux using docker there’s a docker image that shoul
 
 If you want to try this out run 
 
-docker run jeasoup/rpi-timeflux 
+`docker run jeasoup/rpi-timeflux`
 
 this should pull the image and run a container. At the moment it is configured to stay alive till you stop the container, for dev/testing purposes. To get into the container shell, run 
 
@@ -49,6 +51,6 @@ this should pull the image and run a container. At the moment it is configured t
 
 Once in the shell you can use 
 
-timeflux -d test.yaml 
+`timeflux -d test.yaml` 
 
 and it should run the test script.
