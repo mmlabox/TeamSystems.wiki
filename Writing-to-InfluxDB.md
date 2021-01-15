@@ -12,11 +12,13 @@ DataFrameClient(host=self._host, port=self._port, database= self._database, user
 
 This is what you will need to provide when establishing a client:
 
-- host: **ip** (this is the external ip to our VM on GCP)
-- port: **port** (default port used by influxDB)
-- database: **db_name**
-- username: **user_name**
-- password: **password**
+- host (this is the external ip to our VM on GCP)
+- port
+- database
+- username
+- password
+
+To get access to the credentials, please contact a project supervisor.
 
 This is an example of actually writing data. Notice that you need to provide a measurement as the second parameter, recommended example naming of measurement for each team (sensor) is:
 - Audio: **mmbox_audio**
