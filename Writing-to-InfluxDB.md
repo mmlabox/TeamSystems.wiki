@@ -16,7 +16,7 @@ This is what you will need to provide when establishing a client:
 - port: **<port>** (default port used by influxDB)
 - database: **<db_name>**
 - username: **<user_name>**
-- password: **<pass>**
+- password: **<pw>**
 
 This is an example of actually writing data. Notice that you need to provide a measurement as the second parameter, recommended example naming of measurement for each team (sensor) is:
 - Audio: **mmbox_audio**
