@@ -15,7 +15,7 @@ https://github.com/JeaSoup/timeflux_influx
 
 Prerequisites:
 
-* You’ll need [Docker](https://azatb.com/2020/10/25/how-to-install-docker-on-raspberry-pi-4-linux-hint/) installed on your Raspberry 
+* You’ll need [Docker](https://azatb.com/2020/10/25/how-to-install-docker-on-raspberry-pi-4-linux-hint/) installed on your Raspberry (also good [instructions](https://phoenixnap.com/kb/docker-on-raspberry-pi) for install and removal)
 
 Clone the repo linked above and build the docker image. Example of doing this: **docker build -t mmbox/timeflux-bitalino .** note the dot “.” at the end of the command. You need to be in the directory of the actual Dockerfile to use the command. Once the image is done you can run it with the following command:
 
